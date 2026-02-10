@@ -1,0 +1,62 @@
+body {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: Arial;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 380px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,.25);
+}
+
+button {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.hidden { display: none; }
+
+/* Hearts */
+.hearts::before {
+    content: "💖 💕 ❤️ 💘";
+    position: absolute;
+    width: 100%;
+    animation: float 12s linear infinite;
+}
+
+@keyframes float {
+    from { transform: translateY(100%); }
+    to { transform: translateY(-100%); }
+}
+
+/* Slideshow */
+.slideshow {
+    position: relative;
+    height: 200px;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    opacity: 0;
+    transition: opacity 1.5s;
+}
+
+.slide.active {
+    opacity: 1;
+}
