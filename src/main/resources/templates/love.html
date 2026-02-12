@@ -1,36 +1,25 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.w3.org/1999/xhtml">
+<html xmlns:th="http://www.thymeleaf.org">
 <head>
     <title>For You ❤️</title>
     <link rel="stylesheet" href="/css/love.css">
 </head>
 <body>
 
-<audio id="bgMusic" autoplay loop>
+<audio id="bgMusic" loop>
     <source src="/music/love.mp3" type="audio/mpeg">
 </audio>
 
-<div class="hearts"></div>
-
 <div class="card">
-    <h1>💖 Hi <span th:text="${name}"></span> 💖</h1>
 
+    <h1>💖 Hi <span th:text="${name}">My Love</span> 💖</h1>
     <p>I made this just for you 🥰</p>
 
-    <button onclick="revealLove()">Click for Surprise 💌</button>
+    <p class="message">
+        You are my favorite person ❤️ <br/>
+        Happy Valentine’s Day 💘
+    </p>
 
-    <div id="surprise" class="hidden">
-        <div class="slideshow">
-            <img src="/images/pic1.jpg" class="slide active">
-            <img src="/images/pic2.jpg" class="slide">
-            <img src="/images/pic3.jpg" class="slide">
-        </div>
-
-        <p class="message">
-            You are my favorite person ❤️
-            Happy Valentine’s Day 💘
-        </p>
-    </div>
 </div>
 
 <script src="/js/love.js"></script>
